@@ -1,4 +1,12 @@
 This is a abc.txt file
 Updating this file
 
+<<<<<<< HEAD
 Adding another line
+=======
+
+
+
+
+Lineeeesssssss
+>>>>>>> origin/feature
